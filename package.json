@@ -96,7 +96,7 @@
     "chalk": "^6.0.1",
     "eslint": "^10.17.0",
     "fast-glob": "^3.3.3",
-    "rollup": "^4.71.1",
+    "rollup": "^5.2.0",
     "tsup": "^9.0.0",
     "tsx": "^4.23.16",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
